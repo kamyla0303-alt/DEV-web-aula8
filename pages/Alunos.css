@@ -16,7 +16,7 @@
 }
 
 .botao-novo-aluno {
-    background-color: #0d6efd;
+    background-color: #9e227f;
     color: white;
     border: none;
     padding: 12px 18px;
@@ -46,13 +46,13 @@
     margin-right: 8px;
     border: none;
     border-radius: 4px;
-    background-color: #198754;
+    background-color: #6f0bb3;
     color: white;
     cursor: pointer;
 }
 
 .botao-excluir {
-    background-color: #dc3545;
+    background-color: #b6076d;
 }
 
 @media (max-width: 600px) {

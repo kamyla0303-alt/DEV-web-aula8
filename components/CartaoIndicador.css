@@ -6,15 +6,15 @@
     margin: 20px;
     min-width: 180px;
     flex: 1;
-    box-shadow: 0 2px 5px #00000010;
+    box-shadow: 0 2px 5px #612d6b10;
 }
 .cartao-indicador h3 {
-    color: #555;
+    color: #bd0ea0;
     font-size: 16px;
     margin-top: 0;
 }
 .cartao-indicador p {
-    color: #1e3a5f;
+    color: #af0ab4;
     font-size: 30px;
     font-weight: bold;
     margin-bottom: 0;

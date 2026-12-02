@@ -1,0 +1,40 @@
+.pagina-novo-aluno {    
+    padding: 30px; 
+} 
+
+.pagina-novo-aluno h1 {    
+    margin-bottom: 25px;    
+    color: #8e09b6; 
+} 
+
+.campo-formulario {    
+    display: flex;    
+    flex-direction: column;    
+    margin-bottom: 20px;    
+    max-width: 500px; 
+} 
+
+.campo-formulario label {    
+    margin-bottom: 8px;    
+    font-weight: bold; 
+} 
+
+.campo-formulario input {    
+    padding: 12px;    
+    border: 1px solid #eb56b2;    
+    border-radius: 5px;    
+    font-size: 15px; 
+}
+
+.pagina-novo-aluno button {    
+    padding: 12px 25px;    
+    background-color: #eb00a4;    
+    color: white;    
+    border: none;    
+    border-radius: 5px;    
+    cursor: pointer; 
+} 
+
+.pagina-novo-aluno button:hover {    
+     background-color: #6c05b1;
+}
